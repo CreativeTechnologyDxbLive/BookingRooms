@@ -75,8 +75,8 @@ h3 { font-size:30px; letter-spacing:-.05em; }
 .login-form input:focus { border-color:var(--blue); outline:3px solid rgba(23,105,210,.14); }
 .input-icon { position:absolute; z-index:1; top:11px; left:15px; color:var(--blue); font-size:20px; pointer-events:none; }
 .password-toggle { position:absolute; top:8px; right:9px; padding:5px; border:0; background:transparent; color:var(--blue); cursor:pointer; font:inherit; font-size:12px; font-weight:700; }
-.primary-button { display:flex; align-items:center; justify-content:space-between; padding:15px 17px; border:0; border-radius:4px; background:var(--blue); color:var(--white); cursor:pointer; font:inherit; font-weight:700; margin-top:8px; transition:background .2s ease, transform .2s ease; }
-.primary-button:hover { background:#0f57b1; }
+.primary-button { display:flex; align-items:center; justify-content:space-between; padding:15px 17px; border:0; border-radius:4px; background:#9D805F; color:var(--white); cursor:pointer; font:inherit; font-weight:700; margin-top:8px; transition:background .2s ease, transform .2s ease; }
+.primary-button:hover { background:#856A4D; }
 .primary-button:hover { transform:translateY(-1px); }
 .login-error { color:#b42318; font-size:13px; margin:2px 0 4px; }
 .login-note { color:var(--muted); font-size:12px; margin:26px 0 0; }
