@@ -7,6 +7,8 @@ const roomsPanel = document.getElementById('rooms-panel');
 const loginForm = document.getElementById('login-form');
 const loginError = document.getElementById('login-error');
 const logoutButton = document.getElementById('logout-button');
+const passwordInput = document.getElementById('password');
+const togglePassword = document.getElementById('toggle-password');
 
 function showRooms() {
   loginPanel.hidden = true;
@@ -19,6 +21,13 @@ function showLogin() {
 }
 
 if (sessionStorage.getItem(AUTH_KEY) === 'true') showRooms();
+
+togglePassword.addEventListener('click', () => {
+  const isPassword = passwordInput.type === 'password';
+  passwordInput.type = isPassword ? 'text' : 'password';
+  togglePassword.textContent = isPassword ? 'Hide' : 'Show';
+  togglePassword.setAttribute('aria-label', isPassword ? 'Hide password' : 'Show password');
+});
 
 loginForm.addEventListener('submit', (event) => {
   event.preventDefault();
