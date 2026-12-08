@@ -28,17 +28,9 @@ h2 { font-size:32px; letter-spacing:-.045em; }
 .room-card-accent .card-topline { color:#9db1c9; }
 .open-label { color:var(--blue); letter-spacing:.02em; text-transform:none; }
 .room-card-accent .open-label { color:var(--cyan); }
-.room-illustration { display:flex; align-items:end; justify-content:center; gap:7px; height:112px; margin:28px 0 30px; border-bottom:1px solid var(--line); }
+.room-illustration { display:flex; align-items:center; justify-content:center; height:112px; margin:28px 0 30px; border-bottom:1px solid var(--line); }
 .room-card-accent .room-illustration { border-color:#29415d; }
-.room-illustration span { display:block; width:46px; border-radius:3px 3px 0 0; background:#dceaf9; }
-.room-illustration span:nth-child(1) { height:43px; background:#a8c9ee; }
-.room-illustration span:nth-child(2) { height:72px; background:var(--blue); }
-.room-illustration span:nth-child(3) { height:55px; background:#6ddfe0; }
-.room-illustration span:nth-child(4) { height:87px; background:#dceaf9; }
-.room-illustration-two span:nth-child(1) { height:69px; background:#24476b; }
-.room-illustration-two span:nth-child(2) { height:90px; background:var(--cyan); }
-.room-illustration-two span:nth-child(3) { height:46px; background:#4e7092; }
-.room-illustration-two span:nth-child(4) { height:76px; background:var(--blue); }
+.card-logo { display:block; width:min(170px, 70%); max-height:72px; object-fit:contain; }
 .room-kicker { color:var(--blue); font-size:11px; font-weight:700; letter-spacing:.13em; margin:0 0 8px; text-transform:uppercase; }
 .room-card-accent .room-kicker { color:var(--cyan); }
 h3 { font-size:30px; letter-spacing:-.05em; }
@@ -79,3 +71,4 @@ h3 { font-size:30px; letter-spacing:-.05em; }
 .room-grid-three .room-card { min-height:390px; padding-left:23px; padding-right:23px; }
 .room-grid-three h2 { font-size:25px; }
 @media (max-width:700px) { .site-header,main { padding-left:22px; padding-right:22px; } .site-header { padding-top:21px; } .brand img { width:54px; } .header-status { display:none; } .hero { min-height:0; padding:42px 0 46px; } .section-heading { display:block; } .section-note { margin-top:10px; } .room-grid { grid-template-columns:1fr; } .room-card { min-height:390px; } .site-footer { padding-left:22px; padding-right:22px; } .login-panel { max-width:540px; } .login-content { padding:38px 26px 32px; } }
+@media (min-width:701px) and (max-width:950px) { .room-grid-three { grid-template-columns:repeat(2, minmax(0,1fr)); } }
