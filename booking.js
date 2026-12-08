@@ -1,6 +1,6 @@
 const VALID_USERNAME = 'tdra';
 const VALID_PASSWORD = 'tdra@2026';
-const AUTH_KEY = 'tdra-staff-authenticated';
+const AUTH_KEY = 'tdra-admin-authenticated';
 
 const loginPanel = document.getElementById('login-panel');
 const roomsPanel = document.getElementById('rooms-panel');
