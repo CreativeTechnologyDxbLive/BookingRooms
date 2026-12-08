@@ -50,4 +50,21 @@ h3 { font-size:30px; letter-spacing:-.05em; }
 .room-card-accent .card-action { color:var(--white); }
 .room-card-accent .card-action span { color:var(--cyan); }
 .site-footer { display:flex; justify-content:space-between; max-width:1240px; margin:auto; padding:23px 38px 30px; border-top:1px solid var(--line); color:var(--muted); font-size:12px; }
+.footer-link,.back-link { color:var(--blue); font-weight:700; text-decoration:none; }
+.footer-link:hover,.back-link:hover { text-decoration:underline; }
+.booking-page main { padding-top:76px; }
+.login-panel { max-width:540px; margin:0 auto; padding:46px; border:1px solid var(--line); background:var(--white); box-shadow:0 18px 35px rgba(28,62,100,.08); }
+.login-panel h1 { font-size:clamp(38px, 6vw, 62px); }
+.login-form { display:grid; gap:10px; margin-top:32px; }
+.login-form label { color:var(--ink); font-size:13px; font-weight:700; }
+.login-form input { width:100%; padding:14px 15px; border:1px solid #cbd7e4; border-radius:3px; color:var(--ink); font:inherit; margin-bottom:8px; }
+.login-form input:focus { border-color:var(--blue); outline:3px solid rgba(23,105,210,.14); }
+.primary-button { padding:14px 18px; border:0; border-radius:3px; background:var(--blue); color:var(--white); cursor:pointer; font:inherit; font-weight:700; margin-top:8px; }
+.primary-button:hover { background:#0f57b1; }
+.login-error { color:#b42318; font-size:13px; margin:2px 0 4px; }
+.logout-button { border:1px solid var(--line); border-radius:3px; background:transparent; color:var(--muted); cursor:pointer; font:inherit; font-size:13px; font-weight:700; padding:10px 14px; }
+.logout-button:hover { border-color:var(--blue); color:var(--blue); }
+.room-grid-three { grid-template-columns:repeat(3, minmax(0,1fr)); }
+.room-grid-three .room-card { min-height:390px; padding-left:23px; padding-right:23px; }
+.room-grid-three h2 { font-size:25px; }
 @media (max-width:700px) { .site-header,main { padding-left:22px; padding-right:22px; } .site-header { padding-top:21px; } .brand img { width:54px; } .header-status { display:none; } .hero { min-height:0; padding:42px 0 46px; } .section-heading { display:block; } .section-note { margin-top:10px; } .room-grid { grid-template-columns:1fr; } .room-card { min-height:390px; } .site-footer { padding-left:22px; padding-right:22px; } }

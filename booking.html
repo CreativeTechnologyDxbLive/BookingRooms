@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex, nofollow" />
+    <title>TDRA Staff Booking</title>
+    <link rel="icon" type="image/png" href="assets/tdra logo.png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body class="booking-page">
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="TDRA Meeting Rooms home">
+        <img src="assets/tdra logo.png" alt="TDRA logo" />
+        <span>Staff booking</span>
+      </a>
+      <a class="back-link" href="./">Back to home</a>
+    </header>
+
+    <main>
+      <section id="login-panel" class="login-panel" aria-labelledby="login-title">
+        <p class="eyebrow">TDRA internal access</p>
+        <h1 id="login-title">Book a meeting room.</h1>
+        <p class="intro">Enter your staff credentials to view the available meeting rooms.</p>
+        <form id="login-form" class="login-form">
+          <label for="username">Username</label>
+          <input id="username" name="username" type="text" autocomplete="username" required />
+          <label for="password">Password</label>
+          <input id="password" name="password" type="password" autocomplete="current-password" required />
+          <p id="login-error" class="login-error" role="alert" hidden>Username or password is incorrect.</p>
+          <button class="primary-button" type="submit">Continue</button>
+        </form>
+      </section>
+
+      <section id="rooms-panel" class="rooms-section" aria-labelledby="staff-rooms-title" hidden>
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Staff booking</p>
+            <h1 id="staff-rooms-title">Choose a meeting room.</h1>
+          </div>
+          <button id="logout-button" class="logout-button" type="button">Sign out</button>
+        </div>
+        <div class="room-grid room-grid-three">
+          <a class="room-card" href="https://koalendar.com/e/TDRA-MR-New1" target="_blank" rel="noopener noreferrer">
+            <div class="card-topline"><span>01</span><span class="open-label">Open booking ↗</span></div>
+            <div class="room-illustration room-illustration-one" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="room-info"><p class="room-kicker">TDRA / MR</p><h2>Meeting Room 1</h2><p>Open the booking calendar for Meeting Room 1.</p></div>
+            <span class="card-action">Check availability <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="room-card room-card-accent" href="https://koalendar.com/e/TDRA-MR-2" target="_blank" rel="noopener noreferrer">
+            <div class="card-topline"><span>02</span><span class="open-label">Open booking ↗</span></div>
+            <div class="room-illustration room-illustration-two" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="room-info"><p class="room-kicker">TDRA / MR</p><h2>Meeting Room 2</h2><p>Open the booking calendar for Meeting Room 2.</p></div>
+            <span class="card-action">Check availability <span aria-hidden="true">→</span></span>
+          </a>
+          <a class="room-card" href="https://koalendar.com/e/TDRA-MR-3" target="_blank" rel="noopener noreferrer">
+            <div class="card-topline"><span>03</span><span class="open-label">Open booking ↗</span></div>
+            <div class="room-illustration room-illustration-one" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="room-info"><p class="room-kicker">TDRA / MR</p><h2>Meeting Room 3</h2><p>Open the booking calendar for Meeting Room 3.</p></div>
+            <span class="card-action">Check availability <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <script src="booking.js"></script>
+  </body>
+</html>
