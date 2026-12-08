@@ -1,6 +1,0 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 220 72" role="img" aria-labelledby="title desc">
-  <title id="title">TDRA</title><desc id="desc">TDRA wordmark</desc>
-  <rect width="220" height="72" rx="8" fill="#0f2742"/>
-  <path d="M24 18h37v9H49v28h-9V27H24zM70 18h20c12 0 20 7 20 18s-8 19-20 19H70zm10 9v19h9c6 0 10-4 10-10s-4-9-10-9zM119 18h21c10 0 16 5 16 13 0 5-3 10-8 12l10 12h-12l-8-10h-9v10h-10zm10 9v9h10c4 0 7-2 7-5s-3-4-7-4zM166 18h11l17 37h-11l-3-8h-17l-3 8h-11zm5 10-5 11h10z" fill="#fff"/>
-  <path d="M28 61h164" stroke="#3ad4d7" stroke-width="3"/>
-</svg>
