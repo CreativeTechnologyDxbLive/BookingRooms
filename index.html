@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="TDRA meeting room booking portal." />
+    <title>TDRA Meeting Rooms</title>
+    <link rel="icon" type="image/svg+xml" href="assets/tdra-logo.svg" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="./" aria-label="TDRA Meeting Rooms home">
+        <img src="assets/tdra-logo.svg" alt="TDRA logo" />
+        <span>Meeting Rooms</span>
+      </a>
+      <div class="header-status" aria-label="Booking status">
+        <span class="status-dot"></span>
+        <span>Booking portal</span>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="page-title">
+        <div class="hero-copy">
+          <p class="eyebrow">Telecommunications and Digital Government Regulatory Authority</p>
+          <h1 id="page-title">Reserve a room<br /><em>with confidence.</em></h1>
+          <p class="intro">
+            Choose a TDRA meeting room below to check availability and book your time.
+            Your reservation opens securely in a new tab.
+          </p>
+        </div>
+        <div class="hero-mark" aria-hidden="true">TDRA<span>MEETING SPACES</span></div>
+      </section>
+
+      <section class="rooms-section" aria-labelledby="rooms-title">
+        <div class="section-heading">
+          <div>
+            <p class="eyebrow">Select a space</p>
+            <h2 id="rooms-title">Available meeting rooms</h2>
+          </div>
+          <p class="section-note">Two rooms · Live availability</p>
+        </div>
+
+        <div class="room-grid">
+          <a class="room-card" href="https://koalendar.com/e/TDRA-MR-2" target="_blank" rel="noopener noreferrer">
+            <div class="card-topline"><span>01</span><span class="open-label">Open booking <span aria-hidden="true">↗</span></span></div>
+            <div class="room-illustration room-illustration-one" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="room-info">
+              <p class="room-kicker">TDRA / MR</p>
+              <h3>Meeting Room 2</h3>
+              <p>Book a focused space for productive conversations and team collaboration.</p>
+            </div>
+            <span class="card-action">Check availability <span aria-hidden="true">→</span></span>
+          </a>
+
+          <a class="room-card room-card-accent" href="https://koalendar.com/e/TDRA-MR-3" target="_blank" rel="noopener noreferrer">
+            <div class="card-topline"><span>02</span><span class="open-label">Open booking <span aria-hidden="true">↗</span></span></div>
+            <div class="room-illustration room-illustration-two" aria-hidden="true"><span></span><span></span><span></span><span></span></div>
+            <div class="room-info">
+              <p class="room-kicker">TDRA / MR</p>
+              <h3>Meeting Room 3</h3>
+              <p>Reserve a calm, flexible room for workshops, reviews, and important meetings.</p>
+            </div>
+            <span class="card-action">Check availability <span aria-hidden="true">→</span></span>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <span>TDRA · Meeting room booking</span>
+      <span>© <span id="year"></span> TDRA</span>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
